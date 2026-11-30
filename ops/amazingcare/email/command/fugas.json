@@ -1,5 +1,20 @@
 [
  {
+  "id": "amazingcare.email.F15",
+  "titulo": "«Push_Black-Comenzó» (25-nov) llegó a 24 personas: Smart Sending saltó a 11.034",
+  "severidad": 5,
+  "estado": "abierta",
+  "punto_funnel": "campañas",
+  "evidencia": "Klaviyo: Skipped Send del mensaje 01M89D5Q43WD4PWB4AKBNKWMGF = 11.034 el 25-nov; reporte de campaña: 24 destinatarios.",
+  "impacto": "El correo de inicio de Black no llegó a la base. Salió 17,75 h después del PreBlack, dentro de la ventana de Smart Sending de la cuenta (≥ 18 h).",
+  "accion": "En cada envío de evento, Smart Sending apagado o al menos 24 h desde el último envío a la base; revisar la ventana en Configuración de Klaviyo.",
+  "ejecuta": "email",
+  "via": "mcp",
+  "conector": "Klaviyo",
+  "requiere_ok": true,
+  "acceso": "ok"
+ },
+ {
   "id": "amazingcare.email.F01",
   "titulo": "El pop-up de captura casi no se muestra: 18 vistas en 3 semanas, Cyber incluido",
   "severidad": 5,

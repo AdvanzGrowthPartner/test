@@ -3,6 +3,11 @@
 ## Estado actual
 **Último dato leído: 24 nov 2026 (Klaviyo y Shopify). Panel único del OS: https://claude.ai/artifact/G4oH1DpezsbDeyfJneiWBx («Panel del Motor de Correo»). Desde el 24-nov reemplaza al Command «Email OS · AmazingCare» (RhKD7ygrYif6epFeNkYgtA), que queda congelado sin borrar. `command/URL` apunta al panel, y en cada cierre se republica con los datos de `os-data.json` · datos en `os-data.json`.**
 
+### 1-dic · Cierre de Black y grilla de diciembre
+- **Black · Último día** (30-nov, 12:09): 10.754 destinatarios, 19,3% de apertura, 14 compras, CLP 669 mil. Esta vez no hubo envíos saltados.
+- **Evento extendido hasta el 1-dic 23:59.** El seguimiento «[Follow-up] Push_Black-Último día» quedó programado para el 2-dic a las 12:09, después del cierre. Hay que moverlo o cancelarlo: falta el OK del usuario.
+- **Grilla de diciembre:** 10 fichas en Notion (`diciembre/fichas-notion.md`). Ofertas y lanzamientos a la base completa a las 12:30; contenido, intriga y meme solo a activos; saludo de Navidad el 24-dic a las 10:00.
+
 ### 30-nov · Horario del último correo de Black
 - **Lo que salió en Black 2026:**
   - PreBlack (24-nov): 10.929 destinatarios, sin ventas.

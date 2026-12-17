@@ -29,6 +29,12 @@
   - Tendencia: may 14 → jun 14 → jul 12 → ago 22 → sep 24 (en 14 días).
 - **Señales GEO:** autoría ✅ · schema ✅ · FAQ parcial · Wikidata y `llms.txt` pendientes · AggregateRating sin verificar · AI Citation Score sin línea base.
 
+## Blogs de diciembre (17-dic)
+- Los 3 de noviembre (cafeína entrenar, cafeína concentración, verano) están **publicados desde el 19-nov**.
+- 2 nuevos de Antonia subidos **ocultos** para aprobación: `creatina-electrolitos-por-que-combinar` (635898560808) y `creatina-electrolitos-deportes-resistencia` (635898626344). Notion en *Revisión (Oculto)*.
+- Faltan sus portadas y fotos: Notion cambió sus links de archivos y ya no se pueden bajar por API. Ruta: el usuario sube las fotos con el selector de Shopify y se insertan con un `articleUpdate` por blog. Skill actualizada con esto.
+- "Energy en 1 stick" sigue vacía en Notion. El armador de blogs quedó en `herramientas/blog_builder.py`.
+
 ## Métricas al 19-nov (Shopify)
 - Orgánico: nov 1.747 visitas al día 19 (ritmo ~2.750, igual a oct) y 52 compras (3,0%, oct 8% por Cyber).
 - Blog: 382 visitas en nov (ritmo ~600, récord) y 0 compras directas. Los 5 más leídos (isotónica, disautonomía, migraña, creatina mujeres, sodio) tuvieron 239 visitas en 30 días y no generaron compras.

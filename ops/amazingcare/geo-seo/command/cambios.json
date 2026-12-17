@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-17",
+  "cambio": "Nuevo artículo **OCULTO** `creatina-electrolitos-por-que-combinar` (Article/635898560808), texto de Antonia (Notion 1-dic) con FAQ + schema, botones a Creatina + Electrolitos sandía/citrus, foto del producto. \"sachet\"→\"stick\", claim de calambres suavizado. Faltan portada y 5 fotos de Notion.",
+  "por_que": "Blog pedido por el cliente, para aprobación",
+  "revertir": "Borrar el artículo (nunca se publicó)"
+ },
+ {
+  "fecha": "2026-12-17",
+  "cambio": "Nuevo artículo **OCULTO** `creatina-electrolitos-deportes-resistencia` (Article/635898626344), texto de Antonia (Notion 16-dic), mismo formato. Faltan portada y 3 fotos de Notion.",
+  "por_que": "Blog pedido por el cliente, para aprobación",
+  "revertir": "Borrar el artículo (nunca se publicó)"
+ },
+ {
   "fecha": "2026-11-19",
   "cambio": "Fotos de los blogs nuevos: 13 imágenes de Notion subidas a Shopify Files (con alt text) + 1 ya existente (AMAZING_MAYO33836). Portada puesta como imagen destacada y fotos insertadas en el cuerpo de `cafeina-electrolitos-antes-de-entrenar` y `cafeina-concentracion-efectos-cerebro` (siguen OCULTOS). Recuadro de autora con la foto de Antonia.",
   "por_que": "El usuario pidió que Advanz suba portada y fotos, no Antonia",

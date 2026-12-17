@@ -23,6 +23,12 @@ Los dos se usan juntos. Si el trabajo es armar el HTML → el base. Si es escrib
 | 6 | Armar el HTML **final** con las `<img>` ya puestas y crear el artículo **una sola vez**, oculto. | `articleCreate` con `image`, `metafields`, `isPublished:false` |
 | 7 | Grilla de Notion en una pasada: Estado *Revisión (Oculto)*, ID Shopify, handle, título SEO, meta, Schema. | `notion-update-page` |
 
+### ⚠️ Desde dic-2026: los links de fotos de Notion ya no son públicos
+`notion-get-file-download-urls` ahora entrega links `app.notion.com/signed/...` que exigen sesión de Notion: Shopify devuelve `FAILED` y curl recibe "User does not have access". El paso 4 ya no funciona.
+- **Primero buscar en Shopify Files** fotos del producto que sirvan (portadas y fotos de producto suelen estar en la ficha).
+- **Lo que solo está en Notion** (portadas e infografías del blog): el usuario lo descarga de Notion y lo sube con `mcp__Shopify__upload_file` (selector de archivos), nombrando cada archivo `<handle>-N`. Después, un solo `articleUpdate` por blog: portada en `image` y `<img>` en lugar de cada `<!-- FOTO n -->`.
+- No perder tiempo probando `fileCreate` con links de Notion ni pidiendo acceso de red a app.notion.com: no sirve.
+
 ### Reglas del flujo rápido
 
 - **Los links de Notion duran 5 minutos.** Entre pedirlos y usarlos no va nada más: ni builds, ni lecturas, ni texto largo. Máximo ~3–5 fotos por tanda. Si la sesión se reinicia en medio, se piden links nuevos.

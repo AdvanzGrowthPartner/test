@@ -14,6 +14,12 @@
 - **V1 subidas el 10-dic sin respuesta:** No compres, Creatina 25% OFF, Noticia Energy, MEME navideño y Regalos antes del 24. Humor Perdón está «Sin confirmar»; su copy es un teaser de Black y está obsoleto.
 - **Sin empezar:** Feliz Navidad (24-dic) y Año Nuevo ×2 (26 y 29-dic, falta la mecánica). Regalos antes del 24 necesita la fecha límite de despacho.
 
+- **17-dic (tarde):** el usuario reordenó la grilla y va a programar los envíos él mismo en Klaviyo.
+  - 17-dic: Regalo ideal a las 12:30 y Días largos a las 14:30.
+  - 18-dic: Creatina stick a las 12:30 y Meme Energy a las 14:30. Meme Energy sigue en «Cambios».
+  - En Klaviyo no había nada programado. El [Follow-up] Black ya estaba cancelado, así que se cierra ese pendiente.
+  - Riesgo: dos envíos el mismo día con Smart Sending de 18 h; el segundo se salta a quien ya recibió el primero.
+
 ### 1-dic · Cierre de Black y grilla de diciembre
 - **Black · Último día** (30-nov, 12:09): 10.754 destinatarios, 19,3% de apertura, 14 compras, CLP 669 mil. Esta vez no hubo envíos saltados.
 - **Evento extendido hasta el 1-dic 23:59.** El seguimiento «[Follow-up] Push_Black-Último día» quedó programado para el 2-dic a las 12:09, después del cierre. Hay que moverlo o cancelarlo: falta el OK del usuario.

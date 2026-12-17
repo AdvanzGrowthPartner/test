@@ -20,6 +20,7 @@
   - En Klaviyo no había nada programado. El [Follow-up] Black ya estaba cancelado, así que se cierra ese pendiente.
   - Riesgo: dos envíos el mismo día con Smart Sending de 18 h; el segundo se salta a quien ya recibió el primero.
 
+- **Regalo ideal: links y UTM validados por el usuario (17-dic).** Plantilla UJDC5E: PNG original en 5 secciones por color, `utm_campaign=dic-navidad-regalo-ideal` y `utm_content` por sección. Regla de ahora en adelante: subir siempre en PNG original, cortar solo en franjas horizontales en cada cambio de color y usar el formato de UTM de los envíos anteriores.
 - **Regalo ideal (V3) quedó en Klaviyo como borrador:** campaña «AC_DIC01_Navidad_Regalo» (01MA2VBXWRN2R4T2QJDFY1WQ2Q), con la misma audiencia que los envíos de diciembre. La programa el usuario. Los cortes de la imagen están en `diciembre/regalo-ideal/`.
 
 ### 1-dic · Cierre de Black y grilla de diciembre

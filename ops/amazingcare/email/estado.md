@@ -3,6 +3,17 @@
 ## Estado actual
 **Último dato leído: 24 nov 2026 (Klaviyo y Shopify). Panel único del OS: https://claude.ai/artifact/G4oH1DpezsbDeyfJneiWBx («Panel del Motor de Correo»). Desde el 24-nov reemplaza al Command «Email OS · AmazingCare» (RhKD7ygrYif6epFeNkYgtA), que queda congelado sin borrar. `command/URL` apunta al panel, y en cada cierre se republica con los datos de `os-data.json` · datos en `os-data.json`.**
 
+### 17-dic · Revisión de la grilla de diciembre (status, cambios, comentarios)
+- **Enviado en diciembre (Klaviyo):** Extensión Black (1-dic, 7 compras, $309 mil), Berries (5-dic, 6, $326 mil), Creatina+Electrolitos (7-dic, 5, $194 mil), Creatina 2do (9-dic, 6, $281 mil). Todos a la base completa (~10.700), con apertura del 24%. **Nada salió entre el 10 y el 17-dic.**
+- **Aprobados sin envío:** Electrolitos Problema/Solución (3-dic), Us vs Them (4-dic), Regalo ideal (10-dic, V3 del 10-dic), Creatina 5 g stick (11-dic, V3 del 15-dic).
+- **Cambios de la clienta (Frani):**
+  - Ya lo probaste: pasó de teaser a «¡Ya disponible! 25% OFF»; asunto y preview de Notion siguen desactualizados.
+  - Regalo ideal: la bolsa se agrega al pedido y llega para que ellos la armen; no la armamos nosotros. Hay que corregirlo en todos los bloques.
+  - Creatina stick: 6 ajustes, segundo bloque con sandía y bloque tipo marketplace con el descuento de lanzamiento.
+  - Meme Energy: el fondo ya no es celeste, va en tonos Energy (4-dic). Está en Cambios y no hay versión nueva.
+- **V1 subidas el 10-dic sin respuesta:** No compres, Creatina 25% OFF, Noticia Energy, MEME navideño y Regalos antes del 24. Humor Perdón está «Sin confirmar»; su copy es un teaser de Black y está obsoleto.
+- **Sin empezar:** Feliz Navidad (24-dic) y Año Nuevo ×2 (26 y 29-dic, falta la mecánica). Regalos antes del 24 necesita la fecha límite de despacho.
+
 ### 1-dic · Cierre de Black y grilla de diciembre
 - **Black · Último día** (30-nov, 12:09): 10.754 destinatarios, 19,3% de apertura, 14 compras, CLP 669 mil. Esta vez no hubo envíos saltados.
 - **Evento extendido hasta el 1-dic 23:59.** El seguimiento «[Follow-up] Push_Black-Último día» quedó programado para el 2-dic a las 12:09, después del cierre. Hay que moverlo o cancelarlo: falta el OK del usuario.

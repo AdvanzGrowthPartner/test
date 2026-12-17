@@ -20,6 +20,8 @@
   - En Klaviyo no había nada programado. El [Follow-up] Black ya estaba cancelado, así que se cierra ese pendiente.
   - Riesgo: dos envíos el mismo día con Smart Sending de 18 h; el segundo se salta a quien ya recibió el primero.
 
+- **Regalo ideal (V3) quedó en Klaviyo como borrador:** campaña «AC_DIC01_Navidad_Regalo» (01MA2VBXWRN2R4T2QJDFY1WQ2Q), con la misma audiencia que los envíos de diciembre. La programa el usuario. Los cortes de la imagen están en `diciembre/regalo-ideal/`.
+
 ### 1-dic · Cierre de Black y grilla de diciembre
 - **Black · Último día** (30-nov, 12:09): 10.754 destinatarios, 19,3% de apertura, 14 compras, CLP 669 mil. Esta vez no hubo envíos saltados.
 - **Evento extendido hasta el 1-dic 23:59.** El seguimiento «[Follow-up] Push_Black-Último día» quedó programado para el 2-dic a las 12:09, después del cierre. Hay que moverlo o cancelarlo: falta el OK del usuario.

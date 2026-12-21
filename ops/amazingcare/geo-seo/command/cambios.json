@@ -1,5 +1,11 @@
 [
  {
+  "fecha": "2026-12-21",
+  "cambio": "Portadas y fotos de Notion puestas en los 2 blogs ocultos de creatina + electrolitos (635898560808: portada + 5; 635898626344: portada + 3). Subidas 9 imágenes a Shopify Files (`creatina-electrolitos-*`) desde `assets/blog-dic/` del repo. Se cambió la foto de la caja sandía por imágenes con ambos sabores. DSC_1454 (más de 5 MB) se reemplazó por la foto de hidratación.",
+  "por_que": "Blogs completos para aprobación",
+  "revertir": "articleUpdate con el body anterior (sin `<img>` y con las marcas FOTO) y borrar las imágenes con fileDelete"
+ },
+ {
   "fecha": "2026-12-17",
   "cambio": "Nuevo artículo **OCULTO** `creatina-electrolitos-por-que-combinar` (Article/635898560808), texto de Antonia (Notion 1-dic) con FAQ + schema, botones a Creatina + Electrolitos sandía/citrus, foto del producto. \"sachet\"→\"stick\", claim de calambres suavizado. Faltan portada y 5 fotos de Notion.",
   "por_que": "Blog pedido por el cliente, para aprobación",

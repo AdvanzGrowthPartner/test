@@ -28,6 +28,7 @@ Los dos se usan juntos. Si el trabajo es armar el HTML → el base. Si es escrib
 - **Primero buscar en Shopify Files** fotos del producto que sirvan (portadas y fotos de producto suelen estar en la ficha).
 - **Lo que solo está en Notion** (portadas e infografías del blog): el usuario lo descarga de Notion y lo sube con `mcp__Shopify__upload_file` (selector de archivos), nombrando cada archivo `<handle>-N`. Después, un solo `articleUpdate` por blog: portada en `image` y `<img>` en lugar de cada `<!-- FOTO n -->`.
 - No perder tiempo probando `fileCreate` con links de Notion ni pidiendo acceso de red a app.notion.com: no sirve.
+- **Ruta que sí funciona (21-dic):** `notion-get-file-content` con la referencia `notion-file-block://` deja la imagen en disco (tool-results, máx. 5 MB) → convertir a JPG ≤1600 px → commit en `ops/<marca>/geo-seo/assets/` (el usuario debe aprobar el push, porque el repo es público) → `fileCreate` desde `raw.githubusercontent.com/<repo>/<sha>/...`. Mandar el body por variables: un documento GraphQL de más de 16 KB se rechaza.
 
 ### Reglas del flujo rápido
 

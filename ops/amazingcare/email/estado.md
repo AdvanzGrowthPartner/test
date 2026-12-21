@@ -3,6 +3,14 @@
 ## Estado actual
 **Último dato leído: 24 nov 2026 (Klaviyo y Shopify). Panel único del OS: https://claude.ai/artifact/G4oH1DpezsbDeyfJneiWBx («Panel del Motor de Correo»). Desde el 24-nov reemplaza al Command «Email OS · AmazingCare» (RhKD7ygrYif6epFeNkYgtA), que queda congelado sin borrar. `command/URL` apunta al panel, y en cada cierre se republica con los datos de `os-data.json` · datos en `os-data.json`.**
 
+### 21-dic · Creatina 25% OFF enviado
+- Campaña «AC_DIC04_Creatina_25OFF» (01MACZSAVVB4JACTD8AQ1MH50D) programada para el 21-dic a las 18:37 de Chile.
+  - Asunto: «25% OFF en Creatina + Electrolitos 💦». El preview text se edita en la campaña.
+  - Contenido: 5 secciones en PNG con UTM `dic-push-creatina-25off`.
+  - Audiencia: base completa, sin compras de los últimos 14 días, con Smart Sending.
+- Regla: el HTML no lleva preheader escondido; el preview text va solo en el campo de la campaña.
+- Pendiente: leer los resultados a las 24 h.
+
 ### 17-dic · Revisión de la grilla de diciembre (status, cambios, comentarios)
 - **Enviado en diciembre (Klaviyo):** Extensión Black (1-dic, 7 compras, $309 mil), Berries (5-dic, 6, $326 mil), Creatina+Electrolitos (7-dic, 5, $194 mil), Creatina 2do (9-dic, 6, $281 mil). Todos a la base completa (~10.700), con apertura del 24%. **Nada salió entre el 10 y el 17-dic.**
 - **Aprobados sin envío:** Electrolitos Problema/Solución (3-dic), Us vs Them (4-dic), Regalo ideal (10-dic, V3 del 10-dic), Creatina 5 g stick (11-dic, V3 del 15-dic).

@@ -1,5 +1,35 @@
 [
  {
+  "fecha": "2026-12-21",
+  "cambio": "Klaviyo: imágenes PNG, plantilla SYzzYF y campaña en borrador «AC_DIC04_Creatina_25OFF» (01MACZSAVVB4JACTD8AQ1MH50D), sin preheader en el HTML (el preview text se edita en la campaña) y con UTM dic-push-creatina-25off por sección. Todavía no está programada.",
+  "por_que": "El usuario pidió armarla y programarla a las 16:30",
+  "revertir": "Borrar la campaña y la plantilla en Klaviyo"
+ },
+ {
+  "fecha": "2026-12-21",
+  "cambio": "Klaviyo: envío de «AC_DIC04_Creatina_25OFF» lanzado con el OK del usuario («que salga ahora»). Klaviyo lo dejó programado para las 19:03 de Chile (22:03 UTC), con Smart Sending activo.",
+  "por_que": "Pedido del usuario",
+  "revertir": "Antes de las 19:03: revertir a borrador con cancel_campaign_send (revert)"
+ },
+ {
+  "fecha": "2026-12-21",
+  "cambio": "Klaviyo: con el OK del usuario se revirtió la programación de las 19:03 y «AC_DIC04_Creatina_25OFF» se reprogramó para las 18:37 de Chile (21:37 UTC)",
+  "por_que": "El usuario pidió adelantar el envío",
+  "revertir": "Ya enviado: no se puede revertir"
+ },
+ {
+  "fecha": "2026-12-17",
+  "cambio": "Klaviyo: plantilla QSHzVN y campaña en borrador «AC_DIC01_Navidad_Regalo» (01MA2VBXWRN2R4T2QJDFY1WQ2Q) armadas con la V3 aprobada en 7 cortes (132 KB) y links a productos. No está programada ni enviada.",
+  "por_que": "El usuario pidió subirla directo",
+  "revertir": "Borrar la campaña y la plantilla en Klaviyo"
+ },
+ {
+  "fecha": "2026-12-17",
+  "cambio": "Klaviyo: la plantilla UJDC5E de la campaña borrador «AC_DIC01_Navidad_Regalo» se rehizo con la V3 en PNG original, en 5 secciones cortadas en cada cambio de color, con link y UTM por sección (utm_campaign=dic-navidad-regalo-ideal, utm_content por sección) y el footer estándar",
+  "por_que": "Pedido del usuario: formato original, cortes verticales por color, UTM según envíos anteriores",
+  "revertir": "Volver a la versión anterior de la plantilla en Klaviyo, o borrar la campaña"
+ },
+ {
   "fecha": "2026-12-01",
   "cambio": "Notion: 10 fichas nuevas (diciembre, correos 1 al 10) en «Grilla Correos Amazing B2C_8 Spot (+4 Eventos)», con asunto, preview, audiencia, hora, composición y elementos gráficos para diseño. Links en diciembre/fichas-notion.md. En Klaviyo no se cambió nada",
   "por_que": "Pedido del usuario: grilla de diciembre lista para diseño",

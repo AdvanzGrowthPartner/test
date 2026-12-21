@@ -32,6 +32,7 @@
 ## Blogs de diciembre (17-dic)
 - Los 3 de noviembre (cafeína entrenar, cafeína concentración, verano) están **publicados desde el 19-nov**.
 - 2 nuevos de Antonia subidos **ocultos** para aprobación: `creatina-electrolitos-por-que-combinar` (635898560808) y `creatina-electrolitos-deportes-resistencia` (635898626344). Notion en *Revisión (Oculto)*.
+- **21-dic: PUBLICADOS por el usuario** (Notion en Publicado). Falta indexarlos en Search Console y la referencia Wesołowski.
 - **21-dic: los 2 quedaron completos** (portada + fotos, imágenes con ambos sabores). Ruta que funcionó: `notion-get-file-content` (guarda la imagen local, máx. 5 MB) → repo `assets/blog-dic/` → `fileCreate` desde raw.githubusercontent. Faltan el OK de Antonia y la referencia Wesołowski.
 - "Energy en 1 stick" sigue vacía en Notion. El armador de blogs quedó en `herramientas/blog_builder.py`.
 

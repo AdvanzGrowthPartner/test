@@ -3,6 +3,12 @@
 ## Estado actual
 **Último dato leído: 24 nov 2026 (Klaviyo y Shopify). Panel único del OS: https://claude.ai/artifact/G4oH1DpezsbDeyfJneiWBx («Panel del Motor de Correo»). Desde el 24-nov reemplaza al Command «Email OS · AmazingCare» (RhKD7ygrYif6epFeNkYgtA), que queda congelado sin borrar. `command/URL` apunta al panel, y en cada cierre se republica con los datos de `os-data.json` · datos en `os-data.json`.**
 
+### 24-dic · Meme navideño y Feliz Navidad
+- **Meme navideño** (V2): a la base completa, sin compras de los últimos 14 días. Klaviyo lo encoló para las 12:43 CL. UTM `dic-push-meme-navidad`.
+- **Feliz Navidad** (V2): programado a las 18:00 CL, solo a compradores (7.044), con Smart Sending apagado para que no lo salte el envío del mediodía. UTM `dic-navidad-saludo`.
+- La imagen de Feliz Navidad dice «el quipo» en vez de «el equipo». Se avisó al usuario.
+- En Notion: «Llegaron los días largos» figura como Enviado y «Noticia Energy» como Programado, pero ninguno está en Klaviyo.
+
 ### 21-dic · Creatina 25% OFF enviado
 - Campaña «AC_DIC04_Creatina_25OFF» (01MACZSAVVB4JACTD8AQ1MH50D) programada para el 21-dic a las 18:37 de Chile.
   - Asunto: «25% OFF en Creatina + Electrolitos 💦». El preview text se edita en la campaña.

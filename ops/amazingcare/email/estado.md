@@ -4,7 +4,7 @@
 **Último dato leído: 24 nov 2026 (Klaviyo y Shopify). Panel único del OS: https://claude.ai/artifact/G4oH1DpezsbDeyfJneiWBx («Panel del Motor de Correo»). Desde el 24-nov reemplaza al Command «Email OS · AmazingCare» (RhKD7ygrYif6epFeNkYgtA), que queda congelado sin borrar. `command/URL` apunta al panel, y en cada cierre se republica con los datos de `os-data.json` · datos en `os-data.json`.**
 
 ### 24-dic · Meme navideño y Feliz Navidad
-- **Meme navideño** (V2): a la base completa, sin compras de los últimos 14 días. Klaviyo lo encoló para las 12:43 CL. UTM `dic-push-meme-navidad`.
+- **Meme navideño** (V2): a la base completa, sin compras de los últimos 14 días. Reprogramado a las 12:02 CL a pedido del usuario. UTM `dic-push-meme-navidad`.
 - **Feliz Navidad** (V2): programado a las 18:00 CL, solo a compradores (7.044), con Smart Sending apagado para que no lo salte el envío del mediodía. UTM `dic-navidad-saludo`.
 - La imagen de Feliz Navidad dice «el quipo» en vez de «el equipo». El usuario decidió enviarla así.
 - En Notion: «Llegaron los días largos» figura como Enviado y «Noticia Energy» como Programado, pero ninguno está en Klaviyo.
